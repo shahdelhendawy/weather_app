@@ -18,11 +18,13 @@ Everything is done with Riverpod (no `setState`, no `FutureBuilder`).
       providers/   dio_provider.dart, weather_providers.dart, city_providers.dart
       screens/     weather_screen.dart, weather_icon.dart
 
+
 ## Screenshots
 
 | Loading | Data |
 |---|---|
-| ![Loading](lib/screens/loading.png) | ![Data]s(lib/screens/data.png) |
+| ![Loading](./lib/screens/loading.png) | ![Data](./lib/screens/data.png) |
+
 
 ## Run
 

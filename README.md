@@ -22,7 +22,7 @@ Everything is done with Riverpod (no `setState`, no `FutureBuilder`).
 
 | Loading | Data |
 |---|---|
-| ![Loading](screenshots/loading.png) | ![Data](screenshots/data.png) |
+| ![Loading]("C:\Users\raya\weather_app\lib\screens\loading.png") | ![Data]("C:\Users\raya\weather_app\lib\screens\data.png") |
 
 ## Run
 
